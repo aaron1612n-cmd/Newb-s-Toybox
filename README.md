@@ -1,5 +1,3 @@
-# Newb-s-Toybox
-
 # Newb's Toybox
 
 A Doom mod that goes on top of [Project Brutality](https://github.com/pa1nki113r/Project_Brutality). Silly weapons, a cheat panel, Slayer mode and allies.
